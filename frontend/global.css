@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #6366f1;
+    --background: #ffffff;
+    --foreground: #0d0d0d;
+    --sidebar-bg: #f9f9f9;
+    --border: #e5e5e5;
+  }
+
+  .dark {
+    --background: #171717;
+    --foreground: #ececf1;
+    --sidebar-bg: #212121;
+    --border: #303030;
+  }
+}
+
+/* ChatGPT Style Utilities */
+.btn-chatgpt-primary {
+  @apply rounded-xl px-4 py-2 bg-chatgpt-indigo text-white font-semibold active:opacity-80 transition-all;
+}
+
+.btn-chatgpt-secondary {
+  @apply border border-chatgpt-border dark:border-dark-border rounded-xl px-4 py-2 text-chatgpt-text dark:text-dark-text font-medium active:bg-slate-100 dark:active:bg-white/5 transition-all;
+}
+
+.input-chatgpt {
+  @apply bg-chatgpt-bg dark:bg-dark-bg border border-chatgpt-border dark:border-dark-border rounded-2xl px-4 py-3 text-chatgpt-text dark:text-dark-text focus:border-chatgpt-indigo transition-all;
+}
+
+.card-chatgpt {
+  @apply bg-chatgpt-bg dark:bg-dark-bg border border-chatgpt-border dark:border-dark-border rounded-2xl p-6 transition-all;
+}
+
+.shadow-chatgpt {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.dark .shadow-chatgpt {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Typography Scale */
+.text-hero {
+  @apply text-4xl font-bold tracking-tight text-chatgpt-text dark:text-dark-text;
+}
+
+.text-section {
+  @apply text-2xl font-bold tracking-tight text-chatgpt-text dark:text-dark-text;
+}
+
+.text-body {
+  @apply text-[17px] leading-relaxed text-chatgpt-text dark:text-dark-text;
+}
+
+.text-caption {
+  @apply text-sm text-chatgpt-secondary dark:text-dark-secondary;
+}
+
+.text-label {
+  @apply text-xs font-bold uppercase tracking-widest text-chatgpt-secondary dark:text-dark-secondary;
+}

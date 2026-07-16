@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.apkg
+app/__pycache__/
+data/
+static/shadowme_data/
